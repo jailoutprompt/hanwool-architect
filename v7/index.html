@@ -129,7 +129,7 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
 .sk{scroll-snap-align:start;background:#FBFBF9;border:1px solid var(--line-strong);display:flex;flex-direction:column}
 .sk .ph{border:0;border-bottom:1px solid var(--line);aspect-ratio:4/3;background:#FBFBF9}
 .sk .ph img{object-fit:contain;padding:10px}
-.sk-tb{display:grid;grid-template-columns:1fr 70px;font-size:12.5px}
+.sk-tb{display:grid;grid-template-columns:1fr;font-size:12.5px}
 .sk-tb span{padding:8px 11px}
 .sk-tb span+span{border-left:1px solid var(--line);text-align:center}
 .sk.render .ph img{object-fit:cover;padding:0}
@@ -291,12 +291,6 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
 <section class="sheet" aria-label="표지">
   <div class="frame">
     <div class="photo" role="img" aria-label="진례면 담안리 공장. 기울어진 주황빛 패널 외벽과 파란 유리창"></div>
-    <div class="grid-ov" aria-hidden="true">
-      <span class="ax" style="left:12%"></span><span class="bub" style="left:12%">X1</span>
-      <span class="ax" style="left:37%"></span><span class="bub" style="left:37%">X2</span>
-      <span class="ax" style="left:62%"></span><span class="bub" style="left:62%">X3</span>
-      <span class="ax" style="left:87%"></span><span class="bub" style="left:87%">X4</span>
-    </div>
     <div class="dim" aria-hidden="true"><i></i><span>진례면 담안리 공장 · 2022</span><i></i></div>
   </div>
   <aside class="titleblock">
@@ -312,21 +306,20 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
       <div><dt>소재</dt><dd>김해시 활천로36번길 27</dd></div>
       <div><dt>전화</dt><dd><a href="tel:055-326-6004">055-326-6004</a></dd></div>
       <div><dt>사진</dt><dd>진례면 담안리 공장 (2022)</dd></div>
-      <div class="split"><dt>도면번호</dt><dd class="mono">A-000</dd><dd class="mono">N.S.</dd></div>
     </dl>
   </aside>
 </section>
 
 <!-- A-101 -->
 <section class="sec" id="works" aria-labelledby="works-h">
-  <div class="rule"><span>대표 작업 · 지명원 수록 작업 중 사진이 있는 것</span><span class="mono">A-101 · SELECTED WORKS</span></div>
+  <div class="rule"><span>대표 작업</span></div>
   <h2 id="works-h" style="max-width:20ch">머릿속의 상상이 도면이 되고, 그 도면이 건물로 완성되기까지</h2>
   <p class="lede">서로 간의 소통으로 머릿속의 상상을 현실로 옮기고, 그것을 도면으로 정리해 실제 건물로 완성합니다.</p>
 
   <article class="proj" data-group="damanri">
     <header class="proj-hd">
       <h3>진례면 담안리 공장</h3>
-      <div class="meta mono"><b>2022</b> · 공장 · 김해시 진례면<br>아진테크</div>
+      <div class="meta mono"><b>2022</b> · 공장 · 김해시 진례면</div>
     </header>
     <div class="ph c8 r-wide"><button data-lb="damanri" data-i="0"><img src="img/damanri-front.jpg" alt="진례면 담안리 공장 정면. 기울어진 주황빛 패널과 사다리꼴 유리창" loading="lazy" width="1800" height="1350"></button></div>
     <div class="c4 stack">
@@ -341,7 +334,7 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
   <article class="proj" data-group="best">
     <header class="proj-hd">
       <h3>한림면 명동리 공장</h3>
-      <div class="meta mono"><b>2020</b> · 공장 · 김해시 한림면<br>베스트커플러</div>
+      <div class="meta mono"><b>2020</b> · 공장 · 김해시 한림면</div>
     </header>
     <div class="ph c6 r-43"><button data-lb="best" data-i="0"><img src="img/bestcoupler-2.jpg" alt="명동리 공장 사무동. 파란 유리탑과 적갈색 패널" loading="lazy" width="1800" height="1350"></button></div>
     <div class="ph c6 r-43"><button data-lb="best" data-i="1"><img src="img/bestcoupler-3.jpg" alt="명동리 공장 사무동 입구" loading="lazy" width="1800" height="1350"></button></div>
@@ -352,18 +345,18 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
 
   <article class="proj" data-group="seobu">
     <header class="proj-hd">
-      <h3>선천지구 서부새마을금고</h3>
+      <h3>선천지구 금융시설</h3>
       <div class="meta mono"><b>2019</b> · 금융시설 · 김해시 주촌면 선천지구</div>
     </header>
     <div class="pair">
       <figure>
-        <div class="ph r-43"><button data-lb="seobu" data-i="0"><img src="img/seobu-render.jpg" alt="서부새마을금고 계획 이미지. Design by HanWool Architecture" loading="lazy" width="1800" height="1350"></button></div>
+        <div class="ph r-43"><button data-lb="seobu" data-i="0"><img src="img/seobu-render-m.jpg" alt="선천지구 금융시설 계획 이미지. Design by HanWool Architecture" loading="lazy" width="1800" height="1350"></button></div>
         <figcaption><b>계획</b>사무소에서 그린 이미지 (인쇄본 촬영)</figcaption>
       </figure>
       <div class="arrow" aria-hidden="true"><svg viewBox="0 0 56 14" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M0 7h54M47 1l7 6-7 6"/></svg><span class="mono">BUILT</span></div>
       <figure>
         <div class="ph r-43 low"><button data-lb="seobu" data-i="1"><img src="img/seobu-built.jpg" alt="준공된 선천지구 은행 건물 사진 네 장" loading="lazy" width="1600" height="1022"></button></div>
-        <figcaption><b>준공</b>지명원 수록 사진</figcaption>
+        <figcaption><b>준공</b></figcaption>
       </figure>
     </div>
   </article>
@@ -381,63 +374,72 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
       <figure><div class="ph"><button data-lb="older" data-i="4"><img src="img/oedong-edu.jpg" alt="외동 교육연구시설" loading="lazy" width="1800" height="1013"></button></div><figcaption>외동 교육연구시설<span>2016 · 직업훈련소</span></figcaption></figure>
       <figure><div class="ph"><button data-lb="older" data-i="5"><img src="img/ugye-house.jpg" alt="상동면 우계리 주택" loading="lazy" width="960" height="720"></button></div><figcaption>상동면 우계리 주택<span>2018 · 단독주택</span></figcaption></figure>
       <figure><div class="ph low"><button data-lb="older" data-i="6"><img src="img/hanil.jpg" alt="내동 의료시설" loading="lazy" width="720" height="960"></button></div><figcaption>내동 의료시설<span>2013 · 의료시설·근생</span></figcaption></figure>
-      <figure><div class="ph"><button data-lb="older" data-i="7"><img src="img/goodtime.jpg" alt="삼계동 Good Time 빌딩" loading="lazy" width="1475" height="1189"></button></div><figcaption>삼계동 Good Time 빌딩<span>2004 · 상가·사우나·오피스텔 3,000여평</span></figcaption></figure>
-      <figure><div class="ph"><button data-lb="older" data-i="8"><img src="img/gwandong.jpg" alt="관동동 근린생활시설" loading="lazy" width="1280" height="960"></button></div><figcaption>관동동 근린생활시설<span>연도 미기재 · 근생</span></figcaption></figure>
-      <figure><div class="ph"><button data-lb="older" data-i="9"><img src="img/yongdeok.jpg" alt="한림면 용덕리 공장" loading="lazy" width="1800" height="875"></button></div><figcaption>한림면 용덕리 공장<span>2018 · 공장</span></figcaption></figure>
-      <figure><div class="ph"><button data-lb="older" data-i="10"><img src="img/lg-factory.jpg" alt="진례면 담안리 엘지산업 공장" loading="lazy" width="1600" height="1200"></button></div><figcaption>진례면 담안리 엘지산업 공장<span>2012 · 공장</span></figcaption></figure>
+      <figure><div class="ph"><button data-lb="older" data-i="7"><img src="img/goodtime.jpg" alt="삼계동 상가 건물" loading="lazy" width="1475" height="1189"></button></div><figcaption>삼계동 상가 건물<span>2004 · 상가·사우나·오피스텔 3,000여평</span></figcaption></figure>
+      <figure><div class="ph"><button data-lb="older" data-i="8"><img src="img/more-01.jpg" alt="석축 위의 2층 주택" loading="lazy" width="1800" height="1013"></button></div><figcaption>준공 사진<span>주택</span></figcaption></figure>
+      <figure><div class="ph low"><button data-lb="older" data-i="9"><img src="img/more-02.jpg" alt="발코니가 층마다 있는 4층 주택" loading="lazy" width="1350" height="1800"></button></div><figcaption>준공 사진<span>주택</span></figcaption></figure>
+      <figure><div class="ph"><button data-lb="older" data-i="10"><img src="img/more-03.jpg" alt="회색 외벽과 목재 패널의 건물" loading="lazy" width="1800" height="1350"></button></div><figcaption>준공 사진</figcaption></figure>
+      <figure><div class="ph low"><button data-lb="older" data-i="11"><img src="img/more-04.jpg" alt="주택 입면 색연필 스케치 두 장" loading="lazy" width="1350" height="1800"></button></div><figcaption>스케치<span>주택</span></figcaption></figure>
+      <figure><div class="ph"><button data-lb="older" data-i="12"><img src="img/more-05.jpg" alt="소나무 사이의 흰 주택" loading="lazy" width="1800" height="1350"></button></div><figcaption>준공 사진<span>주택</span></figcaption></figure>
+      <figure><div class="ph"><button data-lb="older" data-i="13"><img src="img/more-06.jpg" alt="아치형 유리창의 5층 건물" loading="lazy" width="1800" height="1350"></button></div><figcaption>준공 사진</figcaption></figure>
+      <figure><div class="ph"><button data-lb="older" data-i="14"><img src="img/more-07.jpg" alt="필로티와 유리 난간이 있는 건물" loading="lazy" width="1800" height="1350"></button></div><figcaption>준공 사진</figcaption></figure>
+      <figure><div class="ph"><button data-lb="older" data-i="15"><img src="img/more-08.jpg" alt="필로티 아래 주차장이 있는 건물" loading="lazy" width="1800" height="1350"></button></div><figcaption>준공 사진</figcaption></figure>
+      <figure><div class="ph"><button data-lb="older" data-i="16"><img src="img/more-09.jpg" alt="길게 이어진 필로티 건물" loading="lazy" width="1800" height="1350"></button></div><figcaption>준공 사진</figcaption></figure>
+      <figure><div class="ph"><button data-lb="older" data-i="17"><img src="img/more-10.jpg" alt="그물망 옆 건물 계획 이미지" loading="lazy" width="1280" height="904"></button></div><figcaption>계획 이미지</figcaption></figure>
+      <figure><div class="ph"><button data-lb="older" data-i="18"><img src="img/more-11.jpg" alt="고층 건물 조감도" loading="lazy" width="1800" height="1235"></button></div><figcaption>계획 이미지</figcaption></figure>
+      <figure><div class="ph"><button data-lb="older" data-i="19"><img src="img/more-12.jpg" alt="빨간 파라솔이 있는 건물 계획 이미지" loading="lazy" width="1800" height="1350"></button></div><figcaption>계획 이미지</figcaption></figure>
+      <figure><div class="ph"><button data-lb="older" data-i="20"><img src="img/more-13.jpg" alt="옥상 퍼걸러가 있는 주택" loading="lazy" width="1800" height="1350"></button></div><figcaption>준공 사진<span>주택</span></figcaption></figure>
+      <figure><div class="ph"><button data-lb="older" data-i="21"><img src="img/more-14.jpg" alt="주택 마커 스케치" loading="lazy" width="1800" height="1218"></button></div><figcaption>스케치</figcaption></figure>
     </div>
-    <div class="scroll-hint" aria-hidden="true"><svg viewBox="0 0 34 10" fill="none" stroke="currentColor"><path d="M0 5h32M27 1l5 4-5 4"/></svg>사진 11장</div>
+    <div class="scroll-hint" aria-hidden="true"><svg viewBox="0 0 34 10" fill="none" stroke="currentColor"><path d="M0 5h32M27 1l5 4-5 4"/></svg></div>
   </div>
 </section>
 
 <!-- A-201 -->
 <section class="sec" id="photos" aria-labelledby="photos-h">
-  <div class="rule"><span>현장 사진</span><span class="mono">A-201 · SITE PHOTOGRAPHS</span></div>
+  <div class="rule"><span>현장 사진</span><span class="mono">SITE PHOTOGRAPHS</span></div>
   <h2 id="photos-h">현장에서</h2>
   <p class="lede">공장과 사옥, 근린생활시설, 단독주택과 한옥까지. 사진을 누르면 원래 비율 그대로 크게 보입니다.</p>
   <div class="gal">
-    <div class="ph w4 h3"><button data-lb="gal" data-i="0"><img src="img/r-curve-1.jpg" alt="산자락의 곡선 외벽 건물" loading="lazy" width="2000" height="1500"></button></div>
-    <div class="ph w2"><button data-lb="gal" data-i="1"><img src="img/r-curve-2.jpg" alt="곡선 외벽 건물 전면 유리" loading="lazy" width="1800" height="1350"></button></div>
-    <div class="ph"><button data-lb="gal" data-i="2"><img src="img/r-complex-3.jpg" alt="필로티와 유리 난간이 있는 복합 건물" loading="lazy" width="1800" height="1350"></button></div>
-    <div class="ph w3"><button data-lb="gal" data-i="3"><img src="img/r-hanok.jpg" alt="소나무 사이의 한옥" loading="lazy" width="1800" height="1013"></button></div>
-    <div class="ph w3"><button data-lb="gal" data-i="4"><img src="img/r-hanok-hall.jpg" alt="전통 지붕을 얹은 건물" loading="lazy" width="1800" height="1350"></button></div>
-    <div class="ph"><button data-lb="gal" data-i="5"><img src="img/r-house-stone.jpg" alt="석축 위의 2층 주택" loading="lazy" width="2000" height="1125"></button></div>
-    <div class="ph"><button data-lb="gal" data-i="6"><img src="img/r-house-bw.jpg" alt="흰 벽과 검은 지붕의 주택" loading="lazy" width="1800" height="1350"></button></div>
-    <div class="ph"><button data-lb="gal" data-i="7"><img src="img/r-milseong.jpg" alt="밀성고등학교 건물" loading="lazy" width="1800" height="1273"></button></div>
-    <div class="ph w4"><button data-lb="gal" data-i="8"><img src="img/r-complex-2.jpg" alt="길게 이어진 복합 건물" loading="lazy" width="1800" height="1350"></button></div>
-    <div class="ph w2"><button data-lb="gal" data-i="9"><img src="img/r-house-glass.jpg" alt="유리 난간 2층 주택" loading="lazy" width="1800" height="1350"></button></div>
-    <div class="ph w3"><button data-lb="gal" data-i="10"><img src="img/r-house-dark.jpg" alt="검은 금속 외벽 주택" loading="lazy" width="1800" height="1013"></button></div>
-    <div class="ph w3"><button data-lb="gal" data-i="11"><img src="img/r-hansung.jpg" alt="공장 사옥" loading="lazy" width="1800" height="1013"></button></div>
+    <div class="ph w3"><button data-lb="gal" data-i="0"><img src="img/r-complex-3.jpg" alt="필로티와 유리 난간이 있는 복합 건물" loading="lazy" width="1800" height="1350"></button></div>
+    <div class="ph w3"><button data-lb="gal" data-i="1"><img src="img/r-hanok.jpg" alt="소나무 사이의 한옥" loading="lazy" width="1800" height="1013"></button></div>
+    <div class="ph"><button data-lb="gal" data-i="2"><img src="img/r-hanok-hall.jpg" alt="전통 지붕을 얹은 건물" loading="lazy" width="1800" height="1350"></button></div>
+    <div class="ph"><button data-lb="gal" data-i="3"><img src="img/r-house-stone.jpg" alt="석축 위의 2층 주택" loading="lazy" width="2000" height="1125"></button></div>
+    <div class="ph"><button data-lb="gal" data-i="4"><img src="img/r-house-bw.jpg" alt="흰 벽과 검은 지붕의 주택" loading="lazy" width="1800" height="1350"></button></div>
+    <div class="ph"><button data-lb="gal" data-i="5"><img src="img/r-milseong.jpg" alt="학교 건물" loading="lazy" width="1800" height="1273"></button></div>
+    <div class="ph"><button data-lb="gal" data-i="6"><img src="img/r-complex-2.jpg" alt="길게 이어진 복합 건물" loading="lazy" width="1800" height="1350"></button></div>
+    <div class="ph w2"><button data-lb="gal" data-i="7"><img src="img/r-house-glass.jpg" alt="유리 난간 2층 주택" loading="lazy" width="1800" height="1350"></button></div>
+    <div class="ph w3"><button data-lb="gal" data-i="8"><img src="img/r-house-dark.jpg" alt="검은 금속 외벽 주택" loading="lazy" width="1800" height="1013"></button></div>
+    <div class="ph w3"><button data-lb="gal" data-i="9"><img src="img/r-hansung.jpg" alt="공장 사옥" loading="lazy" width="1800" height="1013"></button></div>
   </div>
 </section>
 
 <!-- A-301 -->
 <section class="desk" id="sketch" aria-labelledby="sketch-h">
-  <div class="rule"><span>스케치 · 계획 이미지</span><span class="mono">A-301 · SKETCHES</span></div>
+  <div class="rule"><span>스케치 · 계획 이미지</span><span class="mono">SKETCHES</span></div>
   <h2 id="sketch-h" class="sec-h" style="font-size:clamp(34px,4.6vw,68px);line-height:1.12;font-weight:800;letter-spacing:-.04em;max-width:16ch">색연필로 먼저 세워 봅니다</h2>
   <div class="bio-line">
     <p>건축사 최재윤은 1989년 <em>투시도와 조감도</em>를 그리는 일로 건축을 시작했습니다. 아래는 사무소에서 그린 색연필 스케치와 계획 이미지입니다.</p>
   </div>
   <div class="sk-row" tabindex="0" aria-label="스케치와 계획 이미지">
-    <figure class="sk"><div class="ph"><button data-lb="sk" data-i="0"><img src="img/s-house-axo.jpg" alt="주택 투시 스케치" loading="lazy" width="1600" height="1291"></button></div><figcaption class="sk-tb"><span>주택 투시 스케치</span><span class="mono">SK-01</span></figcaption></figure>
-    <figure class="sk"><div class="ph"><button data-lb="sk" data-i="1"><img src="img/s-curve-roof.jpg" alt="곡선 지붕 건물 스케치" loading="lazy" width="1600" height="994"></button></div><figcaption class="sk-tb"><span>곡선 지붕 계획</span><span class="mono">SK-02</span></figcaption></figure>
-    <figure class="sk"><div class="ph"><button data-lb="sk" data-i="2"><img src="img/s-block-color.jpg" alt="유리와 패널 외벽 건물 스케치" loading="lazy" width="1600" height="1022"></button></div><figcaption class="sk-tb"><span>근린생활시설 계획</span><span class="mono">SK-03</span></figcaption></figure>
-    <figure class="sk"><div class="ph"><button data-lb="sk" data-i="3"><img src="img/s-tower-axo.jpg" alt="4층 건물 등각 스케치" loading="lazy" width="1600" height="1257"></button></div><figcaption class="sk-tb"><span>4층 건물 등각도</span><span class="mono">SK-04</span></figcaption></figure>
-    <figure class="sk"><div class="ph"><button data-lb="sk" data-i="4"><img src="img/s-corner.jpg" alt="모퉁이 건물 스케치" loading="lazy" width="1600" height="1200"></button></div><figcaption class="sk-tb"><span>모퉁이 건물</span><span class="mono">SK-05</span></figcaption></figure>
-    <figure class="sk"><div class="ph"><button data-lb="sk" data-i="5"><img src="img/s-axo-orange.jpg" alt="사선 패널 건물 스케치" loading="lazy" width="1600" height="909"></button></div><figcaption class="sk-tb"><span>사선 패널 입면</span><span class="mono">SK-06</span></figcaption></figure>
-    <figure class="sk"><div class="ph"><button data-lb="sk" data-i="6"><img src="img/s-office-blue.jpg" alt="유리 업무시설 스케치" loading="lazy" width="1600" height="1200"></button></div><figcaption class="sk-tb"><span>업무시설 계획</span><span class="mono">SK-07</span></figcaption></figure>
-    <figure class="sk"><div class="ph"><button data-lb="sk" data-i="7"><img src="img/s-house-2f.jpg" alt="2층 주택 스케치" loading="lazy" width="1600" height="976"></button></div><figcaption class="sk-tb"><span>2층 주택</span><span class="mono">SK-08</span></figcaption></figure>
-    <figure class="sk render"><div class="ph"><button data-lb="sk" data-i="8"><img src="img/d-wood-pilotis.jpg" alt="목재 루버 외벽의 필로티 건물 계획 이미지" loading="lazy" width="2400" height="1522"></button></div><figcaption class="sk-tb"><span>목재 루버 필로티 건물</span><span class="mono">RD-01</span></figcaption></figure>
-    <figure class="sk render"><div class="ph"><button data-lb="sk" data-i="9"><img src="img/d-cantilever.jpg" alt="캔틸레버 건물 계획 이미지" loading="lazy" width="1600" height="1069"></button></div><figcaption class="sk-tb"><span>캔틸레버 근린생활시설</span><span class="mono">RD-02</span></figcaption></figure>
-    <figure class="sk render"><div class="ph"><button data-lb="sk" data-i="10"><img src="img/d-wedge.jpg" alt="사선 매스 건물 계획 이미지" loading="lazy" width="1600" height="1021"></button></div><figcaption class="sk-tb"><span>사선 매스 계획</span><span class="mono">RD-03</span></figcaption></figure>
-    <figure class="sk render"><div class="ph"><button data-lb="sk" data-i="11"><img src="img/d-house-render.jpg" alt="벽돌과 백색 2층 주택 계획 이미지" loading="lazy" width="1600" height="1121"></button></div><figcaption class="sk-tb"><span>2층 주택 계획</span><span class="mono">RD-04</span></figcaption></figure>
+    <figure class="sk"><div class="ph"><button data-lb="sk" data-i="0"><img src="img/s-house-axo.jpg" alt="주택 투시 스케치" loading="lazy" width="1600" height="1291"></button></div><figcaption class="sk-tb"><span>주택 투시 스케치</span></figcaption></figure>
+    <figure class="sk"><div class="ph"><button data-lb="sk" data-i="1"><img src="img/s-curve-roof.jpg" alt="곡선 지붕 건물 스케치" loading="lazy" width="1600" height="994"></button></div><figcaption class="sk-tb"><span>곡선 지붕 계획</span></figcaption></figure>
+    <figure class="sk"><div class="ph"><button data-lb="sk" data-i="2"><img src="img/s-block-color.jpg" alt="유리와 패널 외벽 건물 스케치" loading="lazy" width="1600" height="1022"></button></div><figcaption class="sk-tb"><span>근린생활시설 계획</span></figcaption></figure>
+    <figure class="sk"><div class="ph"><button data-lb="sk" data-i="3"><img src="img/s-tower-axo.jpg" alt="4층 건물 등각 스케치" loading="lazy" width="1600" height="1257"></button></div><figcaption class="sk-tb"><span>4층 건물 등각도</span></figcaption></figure>
+    <figure class="sk"><div class="ph"><button data-lb="sk" data-i="4"><img src="img/s-corner.jpg" alt="모퉁이 건물 스케치" loading="lazy" width="1600" height="1200"></button></div><figcaption class="sk-tb"><span>모퉁이 건물</span></figcaption></figure>
+    <figure class="sk"><div class="ph"><button data-lb="sk" data-i="5"><img src="img/s-axo-orange.jpg" alt="사선 패널 건물 스케치" loading="lazy" width="1600" height="909"></button></div><figcaption class="sk-tb"><span>사선 패널 입면</span></figcaption></figure>
+    <figure class="sk"><div class="ph"><button data-lb="sk" data-i="6"><img src="img/s-office-blue.jpg" alt="유리 업무시설 스케치" loading="lazy" width="1600" height="1200"></button></div><figcaption class="sk-tb"><span>업무시설 계획</span></figcaption></figure>
+    <figure class="sk"><div class="ph"><button data-lb="sk" data-i="7"><img src="img/s-house-2f.jpg" alt="2층 주택 스케치" loading="lazy" width="1600" height="976"></button></div><figcaption class="sk-tb"><span>2층 주택</span></figcaption></figure>
+    <figure class="sk render"><div class="ph"><button data-lb="sk" data-i="8"><img src="img/d-wood-pilotis.jpg" alt="목재 루버 외벽의 필로티 건물 계획 이미지" loading="lazy" width="2400" height="1522"></button></div><figcaption class="sk-tb"><span>목재 루버 필로티 건물</span></figcaption></figure>
+    <figure class="sk render"><div class="ph"><button data-lb="sk" data-i="9"><img src="img/d-cantilever.jpg" alt="캔틸레버 건물 계획 이미지" loading="lazy" width="1600" height="1069"></button></div><figcaption class="sk-tb"><span>캔틸레버 근린생활시설</span></figcaption></figure>
+    <figure class="sk render"><div class="ph"><button data-lb="sk" data-i="10"><img src="img/d-wedge.jpg" alt="사선 매스 건물 계획 이미지" loading="lazy" width="1600" height="1021"></button></div><figcaption class="sk-tb"><span>사선 매스 계획</span></figcaption></figure>
+    <figure class="sk render"><div class="ph"><button data-lb="sk" data-i="11"><img src="img/d-house-render.jpg" alt="벽돌과 백색 2층 주택 계획 이미지" loading="lazy" width="1600" height="1121"></button></div><figcaption class="sk-tb"><span>2층 주택 계획</span></figcaption></figure>
   </div>
-  <div class="scroll-hint" aria-hidden="true"><svg viewBox="0 0 34 10" fill="none" stroke="currentColor"><path d="M0 5h32M27 1l5 4-5 4"/></svg>스케치 8장 · 계획 이미지 4장</div>
+  <div class="scroll-hint" aria-hidden="true"><svg viewBox="0 0 34 10" fill="none" stroke="currentColor"><path d="M0 5h32M27 1l5 4-5 4"/></svg></div>
 </section>
 
 <!-- A-401 -->
 <section class="sec" id="ledger" aria-labelledby="ledger-h">
-  <div class="rule"><span>작업 연보 · 지명원 2024년 1월판 전체</span><span class="mono">A-401 · PROJECT LEDGER</span></div>
+  <div class="rule"><span>작업 연보</span><span class="mono">PROJECT LEDGER</span></div>
   <div class="arch-top">
     <h2 id="ledger-h">24년 동안 그린 것들</h2>
     <p class="sum" id="sum"></p>
@@ -446,12 +448,11 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
   <div class="legend" id="legend" role="group" aria-label="용도별로 보기"></div>
   <div class="ledger" id="list"></div>
   <p class="empty" id="empty">이 용도로 수록된 작업이 없습니다. 다른 용도를 눌러 보세요.</p>
-  <p class="src">개인 건축주 이름과 지번은 뺐습니다. ‘다수’로 묶여 적힌 줄은 건수에 넣지 않았습니다.</p>
 </section>
 
 <!-- A-501 -->
 <section class="sec" id="architect" aria-labelledby="arc-h">
-  <div class="rule"><span>건축사</span><span class="mono">A-501 · ARCHITECT</span></div>
+  <div class="rule"><span>건축사</span><span class="mono">ARCHITECT</span></div>
   <div class="arc">
     <div class="ph pt"><button data-lb="pt" data-i="0"><img src="img/portrait.jpg" alt="건축사 최재윤" loading="lazy" width="1400" height="933"></button></div>
     <div class="arc-body">
@@ -484,7 +485,7 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
 <!-- A-601 -->
 <footer class="end" id="contact" aria-labelledby="end-h">
   <div class="end-in">
-    <h2 id="end-h">땅과 쓰임을 들고 오시면<br>첫 스케치부터 함께 그립니다</h2>
+    <h2 id="end-h">땅과 쓰임을 알려주시면<br>첫 스케치부터 함께 그립니다</h2>
     <dl class="tb2">
       <div><dt>사무소</dt><dd>한울건축사사무소</dd></div>
       <div><dt>건축사</dt><dd>최재윤 · 제7880호</dd></div>
@@ -494,7 +495,7 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
     </dl>
     <div class="foot">
       <span>© 2000–2026 한울건축사사무소 · 문화적 가치 있는 디자인 창조</span>
-      <span class="mono">시안 v7 · Aside 작성 2026-11-09 · 지명원(2024.1) + 현장 사진 기준</span>
+      <!-- 시안 v7 · Aside 작성 2026-11-09, 수정 2026-12-09 · 지명원(2024.1) + 현장 사진 기준 -->
     </div>
   </div>
 </footer>
@@ -516,7 +517,7 @@ const L=[
 [2001,"김해시 구산운동장 조성사업 (실내체육관·본부석·지하주차장)","P","구산동"],[2001,"삼계시민공원 실내사격장","P","삼계동"],[2001,"한림보건지소","P","한림면"],[2001,"국립김해박물관 옥외 화장실","P","김해시"],[2001,"전남 영암 (주)삼공사 공장 (1,000여평)","F","전남 영암"],[2001,"명법1통 마을회관","P","명법동"],[2001,"삼방동 업무시설 (오피스텔 1,200여평)","C","삼방동"],[2001,"내동 현대자동차 AS센터","C","내동"],[2001,"대동 신동1구 마을회관","P","대동면"],[2001,"창원 팔용동 공장","F","창원"],[2001,"창원 신촌동 첨단정공(주)","F","창원"],[2001,"진례 (주)금성기계","F","진례면"],[2001,"어방동 경일파이프","F","어방동"],[2001,"하키장 공중화장실","P","김해시"],[2001,"체육시설 다목적 화장실","P","김해시"],[2001,"영구암·천진암 소멸식 화장실","P","김해시"],[2001,"수로광장 공중화장실","P","김해시"],[2001,"문화재 및 시장 화장실","P","김해시"],[2001,"장유택지개발지구 수변공원 공중화장실","P","장유"],
 [2002,"차량등록민원실 증축","P","김해시"],[2002,"대동면 보건지소","P","대동면"],[2002,"어방동 아파트","M","어방동"],[2002,"한림면 대단위 축사","X","한림면"],[2002,"진영읍 대단위 축사","X","진영읍"],[2002,"상동면 동해메탈(주) 공장 (800여평)","F","상동면"],[2002,"지내동 (주)삼공사","F","지내동"],[2002,"진례면 (주)국제종합특수강","F","진례면"],[2002,"삼계동 블랙타운 상가 (800여평)","C","삼계동"],[2002,"삼계동 상가 빌딩 (900여평)","C","삼계동"],[2002,"부산 대연동 공동주택","M","부산"],
 [2003,"김해시청 본관 화장실 인테리어","P","김해시"],[2003,"여성복지회관 실내 인테리어","P","김해시"],[2003,"김해시청 대회의실 환경개선 인테리어","P","김해시"],[2003,"삼계시민체육공원 롤러스케이트장 감리","P","삼계동"],[2003,"김해농고 앞 축구장 감리·화장실","P","김해시"],[2003,"진영대창공원 조성사업 감리","P","진영읍"],[2003,"동부테니스장 조성사업 감리","P","김해시"],[2003,"어방체육공원 조성사업 감리","P","어방동"],[2003,"장유체육공원 조성사업 감리","P","장유"],[2003,"안동체육공원 조성사업 감리","P","안동"],[2003,"한림 (주)DHT 공장 (800여평)","F","한림면"],[2003,"어방동 유니시티빌딩 상가 (1,400여평)","C","어방동"],[2003,"외동 찜질방 및 사우나","C","외동"],[2003,"창원 첨단정공(주)","F","창원"],[2003,"한림 대경수지","F","한림면"],[2003,"밀양 삼문동 숙박시설","X","밀양"],[2003,"삼계동 세도나 상가 (1,000여평)","C","삼계동"],[2003,"창원 동읍 상가","C","창원"],[2003,"부산 강서구 경일파이프(주)","F","부산"],[2003,"창녕 중대동민회관","P","창녕"],
-[2004,"동부테니스장 조성공사","P","김해시"],[2004,"불암동사무소 리모델링·주민자치센터 실시설계","P","불암동"],[2004,"악취저감시설물 설치공사","P","김해시"],[2004,"진례면사무소 주민자치센터 실시설계","P","진례면"],[2004,"주촌 백산산업","F","주촌면"],[2004,"한림 (주)상건","F","한림면"],[2004,"삼계동 Good Time 빌딩 (상가·사우나·오피스텔 3,000여평)","C","삼계동"],[2004,"마산 시온코이노빌 레지던스 (3,000여평)","C","마산"],[2004,"한림 (주)대웅피엠티 공장 (1,000여평)","F","한림면"],[2004,"장유 (주)하이코 공장 (1,300여평)","F","장유"],
+[2004,"동부테니스장 조성공사","P","김해시"],[2004,"불암동사무소 리모델링·주민자치센터 실시설계","P","불암동"],[2004,"악취저감시설물 설치공사","P","김해시"],[2004,"진례면사무소 주민자치센터 실시설계","P","진례면"],[2004,"주촌 백산산업","F","주촌면"],[2004,"한림 (주)상건","F","한림면"],[2004,"삼계동 상가 건물 (상가·사우나·오피스텔 3,000여평)","C","삼계동"],[2004,"마산 시온코이노빌 레지던스 (3,000여평)","C","마산"],[2004,"한림 (주)대웅피엠티 공장 (1,000여평)","F","한림면"],[2004,"장유 (주)하이코 공장 (1,300여평)","F","장유"],
 [2005,"삼계야구장 합숙소","P","삼계동"],[2005,"한림 (주)금강ENG","F","한림면"],[2005,"한림 대단위 현대식 축사","X","한림면"],[2005,"주촌 진우산업","F","주촌면"],[2005,"주촌 신안ENG","F","주촌면"],[2005,"한림 (주)정도산업","F","한림면"],[2005,"동상대성지구 (주)대동건설기술단","C","동상동"],[2005,"부산 광안리 주상복합","M","부산"],[2005,"주촌 (주)우신","F","주촌면"],[2005,"주촌 삼양수지","F","주촌면"],[2005,"어방 한국포리마","F","어방동"],[2005,"진영공설운동장 개·보수","P","진영읍"],[2005,"진영 효능원 (노인전문요양시설)","X","진영읍"],[2005,"주공아파트 체육시설","P","김해시"],[2005,"거제 읍민생활공원 (화장실·문화공간)","P","거제"],
 [2006,"한림 천영식품공업사","F","한림면"],[2006,"한국폴리텍대학 증축","X","김해시"],[2006,"한림 (주)부영자원","F","한림면"],[2006,"생림 (주)와이제이","F","생림면"],[2006,"내동 (주)햄튼","C","내동"],[2006,"생림 (주)주노텍","F","생림면"],[2006,"진례 우리화학","F","진례면"],[2006,"한림 지현정공","F","한림면"],[2006,"한림 (주)성산","F","한림면"],[2006,"진영 (주)경우화성","F","진영읍"],[2006,"삼계동 가야대학교 도서관동","X","삼계동"],[2006,"주촌 케이지에스(주)","F","주촌면"],[2006,"진례 한샘정밀","F","진례면"],[2006,"한림 유림테크(주)","F","한림면"],[2006,"진례 동명기계(주)","F","진례면"],[2006,"화목3통 새마을회","P","화목동"],
 [2007,"한림 예광지엔이(주)","F","한림면"],[2007,"한림 (주)동신공업","F","한림면"],[2007,"진영 새롬자원(주)","F","진영읍"],[2007,"진영 동영프라텍","F","진영읍"],
@@ -531,10 +532,10 @@ const L=[
 [2016,"외동 교육연구시설 (직업훈련소)","X","외동"],[2016,"진영읍 본산리 공장","F","진영읍"],[2016,"진영읍 진영리 근생 및 다가구","M","진영읍"],[2016,"진영읍 본산리 근생 및 다가구","M","진영읍"],[2016,"관동동 근생 및 다가구","M","관동동"],[2016,"주촌 망덕리 근린생활시설","C","주촌면"],[2016,"한림 장방리 다가구","M","한림면"],[2016,"근생 및 다가구 주택 다수","*","-"],
 [2017,"진영읍 진영리 단독주택 및 근생","H","진영읍"],[2017,"삼계동 근린생활시설","C","삼계동"],[2017,"함양 서상면 대남리 주택","H","함양"],[2017,"한림면 신천리 동일알루미늄 증축","F","한림면"],[2017,"근린생활시설 및 다가구주택 다수","*","-"],
 [2018,"화목동 주택","H","화목동"],[2018,"삼계동 근린생활시설","C","삼계동"],[2018,"관동동 주택","H","관동동"],[2018,"대동면 덕산리 주택","H","대동면"],[2018,"동상동 주택","H","동상동"],[2018,"한림면 용덕리 공장 (미래인터내셔널)","F","한림면"],[2018,"상동면 우계리 주택","H","상동면"],
-[2019,"풍유동 근생 및 주택","C","풍유동"],[2019,"대동면 덕산리 주택","H","대동면"],[2019,"선천지구 서부새마을금고","C","주촌면"],[2019,"주촌면 선지리 근린생활시설","C","주촌면"],[2019,"예진에프엔지(주)","F","김해시"],[2019,"화목동 주택","H","화목동"],[2019,"상동면 우계리 공장","F","상동면"],
-[2020,"대청동 근린생활시설","C","대청동"],[2020,"풍유동 공장","F","풍유동"],[2020,"진례면 담안리 공장 (이제이피코리아)","F","진례면"],[2020,"한림면 명동리 공장 (베스트커플러)","F","한림면"],[2020,"생림면 나전리 공장 (세중씨엔지)","F","생림면"],[2020,"부산 민락동 근생 및 주택","C","부산"],[2020,"합천 근생 및 단지형 다세대주택","M","합천"],
+[2019,"풍유동 근생 및 주택","C","풍유동"],[2019,"대동면 덕산리 주택","H","대동면"],[2019,"선천지구 금융시설","C","주촌면"],[2019,"주촌면 선지리 근린생활시설","C","주촌면"],[2019,"예진에프엔지(주)","F","김해시"],[2019,"화목동 주택","H","화목동"],[2019,"상동면 우계리 공장","F","상동면"],
+[2020,"대청동 근린생활시설","C","대청동"],[2020,"풍유동 공장","F","풍유동"],[2020,"진례면 담안리 공장 (이제이피코리아)","F","진례면"],[2020,"한림면 명동리 공장","F","한림면"],[2020,"생림면 나전리 공장 (세중씨엔지)","F","생림면"],[2020,"부산 민락동 근생 및 주택","C","부산"],[2020,"합천 근생 및 단지형 다세대주택","M","합천"],
 [2021,"진례면 송현리 근린생활시설","C","진례면"],[2021,"풍유동 근린생활시설","C","풍유동"],[2021,"병동리 공장 (수연PNJ)","F","한림면"],[2021,"관동동 근생 및 주택","C","관동동"],
-[2022,"삼정동 다가구주택","M","삼정동"],[2022,"관동동 근생 및 주택","C","관동동"],[2022,"관동동 자동차관련시설","C","관동동"],[2022,"진영읍 진영리 공장 (삼광선재기계공업)","F","진영읍"],[2022,"명법동 공장 (신풍산기)","F","명법동"],[2022,"진례면 담안리 공장 (아진테크)","F","진례면"],[2022,"봉황동 운동시설","X","봉황동"],[2022,"주촌면 선지리 다가구주택","M","주촌면"],[2022,"한림면 퇴래리 공장","F","한림면"],[2022,"한림면 퇴래리 근린생활시설","C","한림면"],
+[2022,"삼정동 다가구주택","M","삼정동"],[2022,"관동동 근생 및 주택","C","관동동"],[2022,"관동동 자동차관련시설","C","관동동"],[2022,"진영읍 진영리 공장 (삼광선재기계공업)","F","진영읍"],[2022,"명법동 공장 (신풍산기)","F","명법동"],[2022,"진례면 담안리 공장","F","진례면"],[2022,"봉황동 운동시설","X","봉황동"],[2022,"주촌면 선지리 다가구주택","M","주촌면"],[2022,"한림면 퇴래리 공장","F","한림면"],[2022,"한림면 퇴래리 근린생활시설","C","한림면"],
 [2023,"창원 대산면 유등리 단독주택","H","창원"],[2023,"사천 서포면 비토리 단독주택","H","사천"],[2023,"진영읍 본산리 다가구주택 및 근생","M","진영읍"],[2023,"안동 공장","F","안동"],[2023,"강동 한사랑병원 증축","X","강동"],[2023,"진영읍 우동리 근린생활시설","C","진영읍"],[2023,"진영읍 본산리 다가구주택 및 근생","M","진영읍"],[2023,"장유동 근린생활시설","C","장유"],[2023,"대동첨단일반산업단지 공장 (성신)","F","대동면"]
 ];
 const OUTSIDE=new Set(["전남 영암","창원","부산","밀양","창녕","마산","거제","고성","함양","산청","합천","사천"]);
@@ -543,7 +544,7 @@ const years=[...new Set(L.map(r=>r[0]))];
 const byType=t=>real.filter(r=>r[2]===t).length;
 const outside=new Set(real.filter(r=>OUTSIDE.has(r[3])).map(r=>r[3]));
 const fIn=a=>real.filter(r=>r[2]==="F"&&r[3]===a).length;
-document.getElementById('sum').innerHTML=`2000년부터 2023년까지 지명원에 적힌 작업은 <strong>${real.length}건</strong>입니다. 그중 <strong>${byType('F')}건이 공장</strong>이고, 진례면(${fIn('진례면')})과 한림면(${fIn('한림면')})에 절반 가까이 몰려 있습니다. 김해 밖으로는 창원, 부산, 함양, 사천 등 <strong>${outside.size}곳</strong>에서 일했습니다.`;
+document.getElementById('sum').innerHTML=`2000년부터 2023년까지 수행한 작업은 <strong>${real.length}건</strong>입니다. 그중 <strong>${byType('F')}건이 공장</strong>이고, 진례면(${fIn('진례면')})과 한림면(${fIn('한림면')})에 절반 가까이 몰려 있습니다. 김해 밖으로는 창원, 부산, 함양, 사천 등 <strong>${outside.size}곳</strong>에서 일했습니다.`;
 
 let active=null;
 const order=["F","C","M","H","P","X"];
