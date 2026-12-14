@@ -259,7 +259,6 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
   body{font-size:16px}
   .nav{display:none}
   .menu-btn{display:inline-flex!important}
-  .m-cta{display:inline-flex}
   .menu-btn{white-space:nowrap}
   .sheet{grid-template-columns:1fr;padding-top:calc(56px + 12px)}
   .frame{min-height:0;aspect-ratio:4/5}
@@ -288,12 +287,13 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
   .lb-stage{padding:0 10px}
   .lb-prev,.lb-next{top:auto;bottom:-56px;transform:none}
 }
-.menu-btn{display:none;align-items:center;gap:8px;font-size:14px;font-weight:600;border:1px solid var(--line-strong);padding:7px 12px}
-.menu-btn svg{width:16px;height:16px}
+.menu-btn{display:none;align-items:center;justify-content:center;width:44px;height:44px;margin-right:-11px;padding:0;border:0;background:none;color:var(--ink);cursor:pointer}
+.menu-btn svg{width:22px;height:22px}
 .idx{position:fixed;inset:56px 0 auto 0;z-index:39;background:var(--paper);border-bottom:1px solid var(--ink);display:none;padding:10px var(--pad) 18px}
 .idx.open{display:block;animation:lbIn .3s var(--ease)}
 .idx a{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:18px;font-weight:650}
 .idx a .mono{font-size:12px;color:var(--graphite)}
+.idx a.idx-cta{color:var(--terra)}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
@@ -310,17 +310,16 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
     <a href="#architect">건축사</a>
     <a href="#contact" class="cta">문의하기</a>
   </nav>
-  <a class="m-cta" href="#contact">문의하기</a>
-  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="idx">
-    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 4h14M1 8h14M1 12h14"/></svg>도면 목록
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="idx" aria-label="메뉴">
+    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 4h14M1 8h14M1 12h14"/></svg>
   </button>
 </header>
-<nav class="idx" id="idx" aria-label="도면 목록">
+<nav class="idx" id="idx" aria-label="메뉴">
   <a href="#works">작업</a>
   <a href="#sketch">스케치</a>
   <a href="#ledger">작업 연보</a>
   <a href="#architect">건축사</a>
-  <a href="#contact">문의</a>
+  <a href="#contact" class="idx-cta">문의하기</a>
 </nav>
 
 <main id="top">
@@ -465,7 +464,6 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
   <div class="rule"><span>작업 연보</span><span class="mono">PROJECT LEDGER</span></div>
   <div class="arch-top">
     <h2 id="ledger-h">24년 동안 그린 것들</h2>
-    <p class="sum" id="sum"></p>
   </div>
   <div class="chart" id="chart" aria-hidden="true"></div>
   <div class="legend" id="legend" role="group" aria-label="용도별로 보기"></div>
@@ -568,7 +566,6 @@ const years=[...new Set(L.map(r=>r[0]))];
 const byType=t=>real.filter(r=>r[2]===t).length;
 const outside=new Set(real.filter(r=>OUTSIDE.has(r[3])).map(r=>r[3]));
 const fIn=a=>real.filter(r=>r[2]==="F"&&r[3]===a).length;
-document.getElementById('sum').innerHTML=`2000년부터 2023년까지 수행한 작업은 <strong>${real.length}건</strong>입니다. 그중 <strong>${byType('F')}건이 공장</strong>이고, 진례면(${fIn('진례면')})과 한림면(${fIn('한림면')})에 절반 가까이 몰려 있습니다. 김해 밖으로는 창원, 부산, 함양, 사천 등 <strong>${outside.size}곳</strong>에서 일했습니다.`;
 
 let active=null;
 const order=["F","C","M","H","P","X"];
@@ -619,7 +616,7 @@ let set=[],idx=0,lastFocus=null;
 function moreList(b){return (b.dataset.more||'').split(';').filter(Boolean).map(s=>{const p=s.split('|');return{src:p[0],alt:p[1]||''};});}
 function groupItems(g){const out=[];[...document.querySelectorAll(`[data-lb="${g}"]`)].sort((a,b)=>a.dataset.i-b.dataset.i).forEach(b=>{const im=b.querySelector('img');const fig=b.closest('figure');const fc=fig&&fig.querySelector('figcaption');const cap=fc?[...fc.childNodes].map(n=>n.textContent.trim()).filter(Boolean).join(' · '):'';const proj=b.closest('.proj');const h=proj?proj.querySelector('h3').textContent:'';const c=cap||h||im.alt;out.push({src:im.getAttribute('src'),alt:im.alt,cap:c,btn:b,k:0});moreList(b).forEach((m,j)=>out.push({src:m.src,alt:m.alt,cap:c,btn:b,k:j+1}));});return out;}
 function show(){const it=set[idx];lbImg.src=it.src;lbImg.alt=it.alt;lbCap.innerHTML=`${it.cap}`;lbCount.textContent=`${String(idx+1).padStart(2,'0')} / ${String(set.length).padStart(2,'0')}`;document.getElementById('lbPrev').style.visibility=set.length>1?'visible':'hidden';document.getElementById('lbNext').style.visibility=set.length>1?'visible':'hidden';}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-lb]');if(!b)return;set=groupItems(b.dataset.lb);idx=Math.max(0,set.findIndex(it=>it.btn===b&&it.k===(+b.dataset.k||0)));lastFocus=b;show();lb.classList.add('open');document.body.style.overflow='hidden';document.getElementById('lbClose').focus();});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-lb]');if(!b)return;set=groupItems(b.dataset.lb);if(b.closest('.older'))set=set.filter(it=>it.btn===b);idx=Math.max(0,set.findIndex(it=>it.btn===b&&it.k===(+b.dataset.k||0)));lastFocus=b;show();lb.classList.add('open');document.body.style.overflow='hidden';document.getElementById('lbClose').focus();});
 function close(){lb.classList.remove('open');document.body.style.overflow='';lastFocus&&lastFocus.focus();}
 document.getElementById('lbClose').onclick=close;
 document.getElementById('lbPrev').onclick=()=>{idx=(idx-1+set.length)%set.length;show();};
