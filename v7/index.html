@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>한울건축사사무소 · 건축사 최재윤</title>
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta name="description" content="2000년부터 김해에서. 공장·근린생활시설·주택·공공시설을 설계하는 한울건축사사무소, 건축사 최재윤.">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -38,7 +41,8 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
 /* ---------- top bar ---------- */
 .bar{position:fixed;inset:0 0 auto 0;z-index:40;height:56px;display:flex;align-items:center;justify-content:space-between;padding-inline:var(--pad);background:rgba(241,241,238,.94);border-bottom:1px solid var(--line);transition:transform .5s var(--ease)}
 .bar.hide{transform:translateY(-100%)}
-.brand{display:flex;align-items:baseline;gap:12px;text-decoration:none}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{display:block;height:30px;width:auto}
 .brand b{font-weight:800;font-size:17px;letter-spacing:-.02em}
 .brand span{font-size:11px;color:var(--graphite)}
 .nav{display:flex;gap:clamp(14px,2.4vw,34px);font-size:14.5px;font-weight:500}
@@ -68,7 +72,8 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
 .titleblock{background:var(--terra);color:var(--terra-ink);border:1px solid var(--terra-deep);border-left:0;display:flex;flex-direction:column}
 .tb-head{padding:clamp(22px,2.4vw,34px);border-bottom:1px solid rgba(247,239,234,.34)}
 .tb-head .logo{font-size:clamp(40px,4.4vw,64px);font-weight:850;letter-spacing:-.045em;line-height:1}
-.tb-head .logo small{display:block;margin-top:10px;font:500 12px/1.35 var(--mono);letter-spacing:.08em;color:var(--terra-ink-2)}
+.tb-head .logo img{display:block;height:clamp(48px,5vw,72px);width:auto}
+.tb-head .logo small{display:block;margin-top:14px;font:500 12px/1.35 var(--mono);letter-spacing:.08em;color:var(--terra-ink-2)}
 .tb-motto{padding:clamp(22px,2.4vw,34px);flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:16px}
 .tb-motto h1{font-size:clamp(30px,2.75vw,42px);line-height:1.22;font-weight:750;letter-spacing:-.035em;text-wrap:balance}
 .tb-motto p{font-size:15px;line-height:1.65;color:var(--terra-ink-2);max-width:30ch}
@@ -210,7 +215,8 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
 .end .tb2 dt{padding:11px 13px;border-right:1px solid rgba(247,239,234,.3);font-size:13px;color:var(--terra-ink-2)}
 .end .tb2 dd{padding:11px 13px}
 .todo{border:1px dashed rgba(247,239,234,.7);padding:1px 7px;font-size:13.5px}
-.foot{grid-column:1/-1;margin-top:clamp(48px,6vw,90px);padding-top:14px;border-top:1px solid rgba(247,239,234,.4);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12.5px;color:var(--terra-ink-2)}
+.foot{grid-column:1/-1;margin-top:clamp(48px,6vw,90px);padding-top:18px;border-top:1px solid rgba(247,239,234,.4);display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--terra-ink-2)}
+.foot-logo{display:block;height:64px;width:auto}
 
 /* ---------- lightbox ---------- */
 .lb{position:fixed;inset:0;z-index:80;background:rgba(17,18,20,.94);display:none;grid-template-rows:auto 1fr auto;color:#ECECE8}
@@ -279,7 +285,7 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
 <body>
 
 <header class="bar" id="bar">
-  <a class="brand" href="#top"><b>한울건축사사무소</b><span class="mono">HAN WOOL ARCHITECT</span></a>
+  <a class="brand" href="#top"><picture><source media="(max-width:520px)" srcset="img/logo-mark.svg"><img src="img/logo-h.svg" alt="한울건축사사무소" width="204" height="30"></picture></a>
   <nav class="nav" aria-label="주요 메뉴">
     <a href="#works">작업</a>
     <a href="#sketch">스케치</a>
@@ -309,7 +315,7 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
   </div>
   <aside class="titleblock">
     <div class="tb-head">
-      <div class="logo">한울<small>HAN WOOL ARCHITECT<br>SINCE 2000 · GIMHAE</small></div>
+      <div class="logo"><img src="img/logo-mark-white.svg" alt="한울" width="184" height="72"><small>HAN WOOL ARCHITECT<br>SINCE 2000 · GIMHAE</small></div>
     </div>
     <div class="tb-motto">
       <h1>인간 중심의 아름다운 환경창조</h1>
@@ -408,9 +414,6 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
 <section class="desk" id="sketch" aria-labelledby="sketch-h">
   <div class="rule"><span>스케치 · 계획 이미지</span><span class="mono">SKETCHES</span></div>
   <h2 id="sketch-h" class="sec-h" style="font-size:clamp(34px,4.6vw,68px);line-height:1.12;font-weight:800;letter-spacing:-.04em;max-width:16ch">이미지 스케치로 먼저 시작합니다</h2>
-  <div class="bio-line">
-    <p>건축사 최재윤은 1989년 <em>투시도와 조감도</em>를 그리는 일로 건축을 시작했습니다. 아래는 사무소에서 그린 색연필 스케치와 계획 이미지입니다.</p>
-  </div>
   <div class="sk-row" tabindex="0" aria-label="스케치와 계획 이미지">
     <figure class="sk"><div class="ph"><button data-lb="sk" data-i="0"><img src="img/more-04.jpg" alt="주택 입면 색연필 스케치 두 장" loading="lazy" width="1350" height="1800"></button></div><figcaption class="sk-tb"><span>주택 스케치</span></figcaption></figure>
     <figure class="sk"><div class="ph"><button data-lb="sk" data-i="1"><img src="img/more-14.jpg" alt="주택 마커 스케치" loading="lazy" width="1800" height="1218"></button></div><figcaption class="sk-tb"><span>스케치</span></figcaption></figure>
@@ -488,6 +491,7 @@ html{scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
       <div><dt>설립</dt><dd class="mono">2000. 8</dd></div>
     </dl>
     <div class="foot">
+      <img class="foot-logo" src="img/logo-white.svg" alt="한울건축사사무소 HAN WOOL ARCHITECT" width="103" height="64" loading="lazy">
       <span>© 2000–2026 한울건축사사무소 · 문화적 가치 있는 디자인 창조</span>
       <!-- 시안 v7 · Aside 작성 2026-11-09, 수정 2026-12-09 · 지명원(2024.1) + 현장 사진 기준 -->
     </div>
